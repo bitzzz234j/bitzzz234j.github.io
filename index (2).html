@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Juragan Kos: Open World</title>
+<meta name="description" content="Game open world urus kos warisan ayah, jelajahi kampung dan ungkap misteri malam.">
+<style>
+  :root {
+    --malam: #14172e;
+    --malam-terang: #1f2447;
+    --lampu: #f2b84b;
+    --kertas: #f4efe6;
+    --redup: #aeb3d1;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; }
+  body {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+    background: radial-gradient(ellipse at 50% 0%, var(--malam-terang), var(--malam) 70%);
+    color: var(--kertas);
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    line-height: 1.6;
+  }
+  main { width: 100%; max-width: 34rem; }
+  h1 {
+    margin: 0 0 0.75rem;
+    font-size: clamp(2rem, 8vw, 3rem);
+    line-height: 1.1;
+    letter-spacing: -0.02em;
+  }
+  p { margin: 0 0 1.25rem; color: var(--redup); font-size: 1.05rem; }
+  a.unduh {
+    display: inline-block;
+    padding: 0.85rem 1.5rem;
+    border-radius: 0.6rem;
+    background: var(--lampu);
+    color: #1b1403;
+    font-weight: 700;
+    text-decoration: none;
+  }
+  a.unduh:hover { filter: brightness(1.08); }
+  a.unduh:focus-visible { outline: 3px solid var(--kertas); outline-offset: 3px; }
+  footer { margin-top: 2.5rem; font-size: 0.85rem; color: var(--redup); }
+</style>
+</head>
+<body>
+<main>
+  <h1>Juragan Kos: Open World</h1>
+  <p>Urus kos warisan ayah, jelajahi kampung, dan ungkap misteri malam. Menu tersedia dalam bahasa Indonesia dan English, dialog cerita dalam bahasa Indonesia.</p>
+  <a class="unduh" href="https://play.google.com/store/apps/details?id=com.obi.juragankos">Unduh di Google Play</a>
+  <footer>Game ini berisi iklan.</footer>
+</main>
+</body>
+</html>
